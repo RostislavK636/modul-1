@@ -1,0 +1,202 @@
+@font-face {
+    font-family: 'Inter_medium';
+    src: url('fonts/Inter28pt-Medium.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter_bold';
+    src: url('fonts/Inter18pt-Bold.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --color-dark: #000000;
+    --color-light: #FFFFFF;
+    --color-fon: #333333;
+    --color-font: #7A7A7A;
+
+    --border-radius:30px;
+    --border: 1px solid var(--color-light);
+
+    --font-base: 'Inter_medium', sans-serif;
+    --font-bold: 'Inter_bold', sans-serif;
+
+    --container-width: 14400px;
+    --container-padding-x: 15px;
+    
+    --transition-duration: 0.2s;
+}
+
+body{
+    font-family: var(--font-base);
+    color: var(--color-font);
+    font-size: 20px;
+    background-color: var(--color-dark);
+}
+
+a{
+    color: var(--color-light);
+}
+
+.container  {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: var(--container-padding-x);
+}
+
+.container2  {
+    width: 100%;
+    max-width: 925px;
+    margin-inline: auto;
+    padding-inline: var(--container-padding-x);
+    background-color: var(--color-fon);
+    border-radius: 10px;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 36px;
+    color: var(--color-light);
+}
+
+
+
+
+/* шапка */
+/* не получилось сдлеать так что бы шапка была в контейнере 1200пх(все слетало) */
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    border: none;
+}
+
+
+.header-menu-list{
+    display: flex;
+    column-gap: 30px;
+    list-style-type: none;
+    /* емае это как я должен был узнать, всегда было text-decoration: none; а тут херак и чтото новое*/
+}
+
+.header-menu-item{
+    text-decoration: none;
+}
+
+.header-menu-link{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 18px;
+    
+}
+
+
+
+
+
+
+.container{
+    height: 500px;
+    padding-top: 400px;
+    text-align: center;
+}
+
+h1{
+    font-size: 2rem;
+}
+h2{
+    font-size: 2rem;
+}
+
+
+
+
+
+
+
+
+/* footer */
+
+.footer-row{
+
+    background-color: var(--color-fon);
+    padding: 0;
+    margin: 0;
+    display: flex;
+    padding-bottom: 0px;
+    position: absolute;
+    bottom: 0px;
+}
+
+.row1{
+    width: 30%;
+    text-align: center;
+    padding-top: 85px;
+    padding-left: 20px;
+}
+.row2{
+    width: 70%;
+
+}
+
+.row2 p{
+    text-align: center;
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+
+.footer-ul{
+    text-decoration: none;
+    column-count: 2;
+        padding-left: 250px;
+        font-size: 1.2rem;
+}
+
+ul{
+    text-decoration: none;
+    
+}
+li{
+    text-decoration: none;
+    padding: 5px;
+}
+a{
+    text-decoration: none;
+}
+
+@media(max-width: 1000px) {
+    /* headr */
+    .header{
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-menu-list{
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+/* footer */
+.row1 p{
+    padding-top: 20px;
+    font-size: 1rem;
+}
+.footer-ul{
+    text-decoration: none;
+    column-count: 3;
+    padding-left: 30px;
+    font-size: 1rem;
+}
+.footer-ul li{
+    padding-top: 27px;}
+}

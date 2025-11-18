@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="main.css" />
+    <title>Регистрация</title>
+  </head>
+  <body>
+    <header class="header">
+      <a href="header-logo" href="/">
+        <img
+          src="images/logo.png"
+          alt="Logotip"
+          width="120px"
+          height="62px"
+          loading="lazy" />
+      </a>
+      <nav class="header-menu">
+        <ul class="header-menu-list">
+          <li class="header-menu-item">
+            <a class="header-menu-link" href="/">Регистрация</a>
+          </li>
+          <li class="header-menu-item">
+            <a class="header-menu-link" href="/">Авторизация</a>
+          </li>
+          <li class="header-menu-item">
+            <a class="header-menu-link" href="/">Личный кабинет</a>
+          </li>
+          <li class="header-menu-item">
+            <a class="header-menu-link" href="/">О нас</a>
+          </li>
+          <li class="header-menu-item">
+            <a class="header-menu-link" href="/">Конкурсы</a>
+          </li>
+          <li class="header-menu-item">
+            <a class="header-menu-link" href="/">Поиск</a>
+          </li>
+          <li class="header-menu-item">
+            <a class="header-menu-link" href="/">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="light-item">
+        <a href="/">
+          <img
+            src="images/sun.png"
+            alt="sun"
+            width="53px"
+            height="110px"
+            loading="lazy" />
+        </a>
+      </div>
+    </header>
+
+    <section>
+      <div class="cont">
+        <div class="registration-container">
+          <h2>Регистрация</h2>
+
+          <div class="form">
+            <form action="/">
+              <div class="first-name">
+                <label for="first-name">Имя</label>
+                <input type="text" required />
+              </div>
+
+              <div class="age">
+                <!-- с возможностью указания значения не менее, чем двумя способами -->
+                <label for="age">Возраст</label>
+                <input type="number" min="0" required />
+              </div>
+
+              <div class="gender">
+                <label for="gender">Пол</label>
+                <select id="gender" name="gender" required>
+                  <option value="" disabled selected>Выберите пол</option>
+                  <option value="male">Мужской</option>
+                  <option value="female">Женский</option>
+                </select>
+              </div>
+
+              <div class="password">
+                <label for="password">Пароль</label>
+                <input type="text" required />
+              </div>
+
+              <div class="repeat-password">
+                <label for="repeat-password">Пароль</label>
+                <input type="text" required />
+              </div>
+            </form>
+          </div>
+
+          <div class="button-login">
+            <a href="/">
+              <button class="btn-login">Зарегестрироваться</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-footer">
+      <div class="footer-row">
+        <div class="row1">
+          <p>Телефон: <a href="/">+7(994)934-84-75</a></p>
+          <p>Email: <a href="/">gadjishja@mail.ru</a></p>
+        </div>
+
+        <div class="row2">
+          <p>Навигация по сайту:</p>
+          <ul class="footer-ul">
+            <li><a href="/">Главная-светлая</a></li>
+            <li><a href="/">Главная</a></li>
+            <li><a href="/">Личный кабинет</a></li>
+            <li><a href="/">Страница не найдена</a></li>
+            <li><a href="/">Конкурс</a></li>
+            <li><a href="/">Регистрация</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

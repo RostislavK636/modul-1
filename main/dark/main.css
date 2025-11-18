@@ -1,0 +1,454 @@
+@font-face {
+    font-family: 'Inter_medium';
+    src: url('fonts/Inter28pt-Medium.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter_bold';
+    src: url('fonts/Inter18pt-Bold.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --color-dark: #000000;
+    --color-light: #FFFFFF;
+    --color-fon: #333333;
+    --color-font: #7A7A7A;
+
+    --border-radius:30px;
+    --border: 1px solid var(--color-light);
+
+    --font-base: 'Inter_medium', sans-serif;
+    --font-bold: 'Inter_bold', sans-serif;
+
+    --container-width: 14400px;
+    --container-padding-x: 15px;
+    
+    --transition-duration: 0.2s;
+}
+
+body{
+    font-family: var(--font-base);
+    color: var(--color-font);
+    font-size: 20px;
+    background-color: var(--color-dark);
+}
+
+a{
+    color: var(--color-light);
+}
+
+.container  {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: var(--container-padding-x);
+}
+
+.container2  {
+    width: 100%;
+    max-width: 925px;
+    margin-inline: auto;
+    padding-inline: var(--container-padding-x);
+    background-color: var(--color-fon);
+    border-radius: 10px;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 36px;
+    color: var(--color-light);
+}
+
+
+
+
+/* шапка */
+/* не получилось сдлеать так что бы шапка была в контейнере 1200пх(все слетало) */
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: none;
+}
+
+
+.header-menu-list{
+    display: flex;
+    column-gap: 30px;
+    list-style-type: none;
+    /* емае это как я должен был узнать, всегда было text-decoration: none; а тут херак и чтото новое*/
+}
+
+.header-menu-item{
+    text-decoration: none;
+}
+
+.header-menu-link{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 18px;
+    
+}
+
+
+
+
+
+/* Первый слайдер */
+
+
+/* section 2 
+Авторизация */
+
+/* .container2{
+    padding: 30px;
+    margin-block-end: 50px;
+}
+
+.container2 h2{
+    color: var(--color-light);
+    font-size: 52px;
+    text-align: center;
+}
+
+.form {
+    text-align: center;
+}
+
+.form p{
+    margin-top: 0;
+}
+
+.form a{
+    text-decoration: none;
+}
+
+input{
+    background-color: var(--color-fon);
+    color: var(--color-font);
+    margin: 10px;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.btn-login{
+    width: 365px;
+    height: 45px;
+    background-color: var(--color-font);
+    color: var(--color-dark);
+} */
+
+/* section form
+Рассылка */
+.container2{
+    padding-block: 30px;
+}
+
+.container2 h2{
+    color: var(--color-light);
+    font-size: 32px;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.form {
+    text-align: center;
+}
+
+.form p{
+    margin-top: 0;
+}
+
+.form a{
+    text-decoration: none;
+}
+
+input{
+    background-color: var(--color-fon);
+    color: var(--color-font);
+    margin: 10px;
+    margin-bottom: 20px;
+    font-size: 36px;
+    font-weight: 700;
+    border-style: none;
+    border-bottom: 1px solid var(--color-font);
+    
+}
+
+.btn-ins{
+    /* remove default behavior */
+  appearance:none;
+  -webkit-appearance:none;
+  /* usual styles */
+  padding:10px;
+  border:none;
+  background-color: var(--color-font);
+  color:#fff;
+  font-weight:600;
+  border-radius:5px;
+  width:52%;
+}
+
+
+
+/* section about_me 
+O компании*/
+
+.about_me_div{
+    display: flex;
+
+    flex-direction: row;
+    margin-top: 150px;
+    margin-bottom: 300px;
+}
+
+.about_me-text{
+    width: 50%;
+}
+
+.about_me-text p{
+    padding-right: 10px;
+}
+
+.about_me-photo{
+    width: 50%;
+}
+
+.about_me-photo img {
+  width: 100%; /* картинка адаптируется по ширине блока */
+  height: auto;
+}
+
+
+/* section video */
+
+
+.video{
+    background-color: var(--color-light);
+    text-align: center;
+    border-radius: 10px;
+    margin-block: 100px;
+}
+
+.video h2{
+    color: var(--color-dark);
+    padding-block: 30px;
+}
+
+.video img{
+    margin-block: 30px;
+}
+
+/* section card */
+
+.section_card{
+    margin-block: 300px;
+}
+
+.row  {
+    display: flex;
+    margin: 10px;
+    justify-content: space-evenly;
+}
+
+.card{
+    width: 350px;
+    height: 570px;
+    background-color: var(--color-light);
+    padding: 8px;
+    margin: 15px;
+    border-radius: 13px;
+}
+
+.card h3{
+    color: var(--color-dark);
+    font-size: 25px;
+}
+
+.card-feadback{
+    display: flex;
+    justify-content: space-between;
+}
+
+.stars2{
+    margin: 0;
+    padding-right: 15px;
+}
+
+/* Comment */
+
+.comment{
+    background-color: var(--color-fon);
+    margin-block: 300px;
+    border-radius: 10px;
+}
+
+.comment-feadback{
+    text-align: center;
+    font-size: 54px;
+    padding-top: 30px;
+}
+
+.comment-about_me_div{
+    display: flex;
+    padding: 10px;
+}
+
+.comment_str{
+    margin-left: 30px;
+}
+
+.btn{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.option{
+    text-align: center;
+    font-size: 2rem;
+}
+
+.comment_about_me-photo img{
+    padding-left: 60px;
+}
+
+
+
+
+/* footer */
+.section-footer{
+    padding-left: 30px;
+}
+
+.footer-row{
+    height: 230px;
+    width: 100%;
+    background-color: var(--color-fon);
+    padding: 0;
+    margin: 0;
+    display: flex;
+    border-radius: 10px;
+    
+}
+
+.row1{
+    width: 30%;
+    text-align: center;
+    padding-top: 85px;
+    padding-left: 20px;
+}
+.row2{
+    width: 70%;
+
+}
+
+.row2 p{
+    text-align: center;
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+
+.footer-ul{
+    text-decoration: none;
+    column-count: 2;
+        padding-left: 250px;
+        font-size: 1.2rem;
+}
+
+ul{
+    text-decoration: none;
+    
+}
+li{
+    text-decoration: none;
+    padding: 5px;
+}
+a{
+    text-decoration: none;
+}
+
+
+
+
+@media(max-width: 1000px) {
+    /* headr */
+    .header{
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-menu-list{
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+/* slider */
+
+.slider-img img{
+width: 750px;
+}
+
+
+/* card */
+.row{
+    flex-wrap: wrap;
+}
+
+
+/* about me */
+.about_me_div{
+    display: flex;
+
+    flex-direction: column;
+}
+.comment-about_me_div{
+    display: block;
+}
+.about_me-text{
+width: 100%;
+}
+.about_me-photo{
+    width: 100%;
+}
+.comment-feadback{
+    margin-bottom: 30px;
+}
+
+.comment_about_me-photo{
+    display: flex;
+    justify-content: center;
+}
+
+.comment_about_me-photo img{
+    padding: 0;
+
+}
+.feadback{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* footer */
+.row1 p{
+    padding-top: 20px;
+    font-size: 1rem;
+}
+.footer-ul{
+    text-decoration: none;
+    column-count: 3;
+    padding-left: 30px;
+    font-size: 1rem;
+}
+.footer-ul li{
+    padding-top: 27px;}
+}
+
